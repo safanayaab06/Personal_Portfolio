@@ -1,0 +1,352 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Safa Nayaab's personal portfolio website">
+    <title>Safa Nayaab | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">SAFA<span>.</span></a>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME SECTION -->
+
+        <section id="home" class="hero section">
+            <div class="hero-content reveal">
+
+                <p class="eyebrow">WELCOME TO MY DIGITAL SPACE</p>
+
+                <h1>Hello, I'm <span>Safa Nayaab</span></h1>
+
+                <h2>I'm a <span id="typing"></span><span class="cursor">|</span></h2>
+
+                <p class="hero-description">
+                    A Computer Science Engineering student passionate
+                    about technology, web development and creative
+                    problem solving. I love turning ideas into
+                    meaningful digital experiences.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">Explore My Work ↗</a>
+                    <a href="#contact" class="btn btn-outline">Let's Connect</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/safanayaab06"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+                    <span>•</span>
+                    <a href="#about">Know More About Me</a>
+                </div>
+
+            </div>
+
+            <div class="hero-image reveal">
+                <div class="image-glow"></div>
+                <div class="image-frame">
+                    <img src="profile.jpeg" alt="Portrait of Safa Nayaab">
+                </div>
+                <div class="floating-tag">CSE STUDENT ✦</div>
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+
+        <section id="about" class="section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+                <p>A little introduction about who I am.</p>
+            </div>
+
+            <div class="about-container reveal">
+
+                <div class="about-card">
+                    <h3>My Introduction</h3>
+
+                    <p>
+                        Hello! I'm Safa Nayaab, a Computer Science
+                        Engineering student at Rajeev Institute of
+                        Technology, Hassan.
+
+                        I am interested in programming, web development
+                        and exploring new technologies. I enjoy learning
+                        through practical projects and improving my
+                        problem-solving abilities.
+                    </p>
+
+                    <p>
+                        My goal is to grow as a developer, gain practical
+                        experience and create useful digital solutions.
+                    </p>
+                </div>
+
+                <div class="about-details">
+                    <div class="detail-card">
+                        <span>01</span>
+                        <h3>Learning</h3>
+                        <p>Always exploring new technologies.</p>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>02</span>
+                        <h3>Creating</h3>
+                        <p>Building projects through code.</p>
+                    </div>
+
+                    <div class="detail-card">
+                        <span>03</span>
+                        <h3>Growing</h3>
+                        <p>Improving my skills every day.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+
+        <section id="education" class="section alternate">
+            <div class="section-heading reveal">
+                <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+                <h2>My <span>Education</span></h2>
+                <p>The journey behind my learning.</p>
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-card">
+                        <p class="timeline-date">2024 – 2028</p>
+                        <h3>Bachelor of Engineering</h3>
+                        <h4>Computer Science and Engineering</h4>
+                        <p>Rajeev Institute of Technology, Hassan</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot"></div>
+
+                    <div class="timeline-card">
+                        <p class="timeline-date">Previous Education</p>
+                        <h3>Pre-University Education</h3>
+                        <p>Higher Secondary Education</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+
+        <section id="skills" class="section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">WHAT I WORK WITH</p>
+                <h2>My <span>Skills</span></h2>
+                <p>Technologies and areas I am learning.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">H</div>
+                    <h3>HTML</h3>
+                    <p>Web page structure</p>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-level="80"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">C</div>
+                    <h3>CSS</h3>
+                    <p>Web styling and layouts</p>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-level="70"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">JS</div>
+                    <h3>JavaScript</h3>
+                    <p>Interactive web pages</p>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-level="45"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card reveal">
+                    <div class="skill-icon">UI</div>
+                    <h3>UI Design</h3>
+                    <p>Creative interface design</p>
+                    <div class="skill-track">
+                        <div class="skill-fill" data-level="55"></div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+
+        <section id="projects" class="section alternate">
+            <div class="section-heading reveal">
+                <p class="eyebrow">MY RECENT WORK</p>
+                <h2>Featured <span>Projects</span></h2>
+                <p>Some projects from my development journey.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <div class="project-card reveal">
+                    <div class="project-number">01</div>
+                    <p class="project-category">WEB DEVELOPMENT</p>
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        A personal website showcasing my introduction,
+                        education, skills and projects.
+                    </p>
+                    <div class="tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="#home" class="project-link">Explore Website ↗</a>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-number">02</div>
+                    <p class="project-category">API DEVELOPMENT</p>
+                    <h3>RelayAPI Workspace</h3>
+                    <p>
+                        An API testing workspace designed to help
+                        developers manage and test their APIs.
+                    </p>
+                    <div class="tech-tags">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>PostgreSQL</span>
+                    </div>
+                    <a href="https://github.com/safanayaab06/relayapi-integrated"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">GitHub ↗</a>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-number">03</div>
+                    <p class="project-category">WEB DEVELOPMENT</p>
+                    <h3>Student Resource Hub</h3>
+                    <p>
+                        A student-focused platform designed to organise
+                        and present useful academic resources.
+                    </p>
+                    <div class="tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="https://github.com/safanayaab06/student-resource-hub"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">GitHub ↗</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+
+        <section id="contact" class="section">
+            <div class="section-heading reveal">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Get In <span>Touch</span></h2>
+                <p>Have a project idea or want to connect? Send a message.</p>
+            </div>
+
+            <div class="contact-container reveal">
+
+                <div class="contact-info">
+                    <h3>Let's Talk!</h3>
+                    <p>
+                        I'm always interested in learning, collaboration
+                        and new opportunities.
+                    </p>
+
+                    <a href="https://github.com/safanayaab06"
+                       target="_blank" rel="noopener noreferrer">
+                        GitHub Profile ↗
+                    </a>
+                </div>
+
+                <form id="contactForm">
+
+                    <input type="text" id="name"
+                           placeholder="Your Name" required>
+
+                    <input type="email" id="email"
+                           placeholder="Your Email" required>
+
+                    <textarea id="message"
+                              placeholder="Your Message"
+                              required></textarea>
+
+                    <button type="submit" class="btn">
+                        Send Message ↗
+                    </button>
+
+                    <p id="formMessage" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer>
+        <a href="#home" class="footer-logo">SAFA<span>.</span></a>
+        <p>Designed and developed by Safa Nayaab.</p>
+        <p>© <span id="year"></span> All Rights Reserved.</p>
+    </footer>
+
+    <!-- BACK TO TOP -->
+
+    <button id="backToTop" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
